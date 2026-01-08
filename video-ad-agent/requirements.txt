@@ -16,3 +16,7 @@ yt-dlp
 python-dotenv
 pydantic
 rich
+
+# Web API
+fastapi
+uvicorn[standard]
