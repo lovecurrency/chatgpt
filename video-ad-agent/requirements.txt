@@ -1,0 +1,18 @@
+# LLM & Agent
+aisuite
+langgraph
+langchain-core
+
+# APIs
+google-generativeai
+elevenlabs
+httpx
+
+# Video/Audio
+ffmpeg-python
+yt-dlp
+
+# Utilities
+python-dotenv
+pydantic
+rich
